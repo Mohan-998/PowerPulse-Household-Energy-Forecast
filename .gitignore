@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+
+# Data
+data/household_power_consumption.txt
+*.csv
+
+# Models (optional, if too large)
+# models/
+
+# Environment
+.env
+venv/
+env/
